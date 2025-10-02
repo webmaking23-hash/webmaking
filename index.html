@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelCraft | Web Design Wizards</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#6366f1',
+                        secondary: '#10b981',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .vanta-bg {
+            min-height: 100vh;
+        }
+        .hover-scale {
+            transition: transform 0.3s ease;
+        }
+        .hover-scale:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-gray-900">
+    <!-- Vanta.js Background -->
+    <div id="vanta-bg" class="vanta-bg absolute inset-0 -z-10" style="background-color: #111827;"></div>
+    <!-- Navigation -->
+    <nav class="bg-black backdrop-blur-md shadow-sm fixed w-full z-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <i data-feather="box" class="text-primary h-6 w-6"></i>
+                        <span class="ml-2 text-xl font-bold text-white">PixelCraft</span>
+                    </div>
+                </div>
+                <div class="hidden md:ml-6 md:flex md:items-center md:space-x-8">
+                    <a href="#" class="text-white hover:text-primary px-3 py-2 text-sm font-medium">Home</a>
+                    <a href="#about" class="text-white hover:text-primary px-3 py-2 text-sm font-medium">About</a>
+                    <a href="#contact" class="text-white hover:text-primary px-3 py-2 text-sm font-medium">Contact</a>
+                    <a href="#" class="bg-primary text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-primary/90 transition">Get a Quote</a>
+</div>
+<div class="-mr-2 flex items-center md:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-300 hover:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-primary">
+                        <i data-feather="menu" class="h-6 w-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+<!-- Hero Section -->
+    <section class="pt-32 pb-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto relative">
+        <div class="text-center">
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold text-gray-900 mb-6">
+                We Craft <span class="text-primary">Digital</span> Magic
+            </h1>
+            <p class="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto mb-10">
+                PixelCraft transforms your vision into stunning, high-performing websites that captivate and convert.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#" class="bg-primary hover:bg-primary/90 text-white font-medium py-3 px-6 rounded-lg transition shadow-lg hover:shadow-xl">
+                    Start Your Project
+                </a>
+                <a href="#portfolio" class="bg-white hover:bg-gray-50 text-gray-800 font-medium py-3 px-6 rounded-lg transition border border-gray-200 shadow hover:shadow-md">
+                    See Our Work
+                </a>
+            </div>
+        </div>
+        <div class="mt-20 grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div class="bg-white p-6 rounded-xl shadow-md hover-scale">
+                <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                    <i data-feather="codesandbox" class="text-primary w-6 h-6"></i>
+                </div>
+                <h3 class="text-lg font-semibold text-gray-900 mb-2">Custom Development</h3>
+                <p class="text-gray-600">Tailored solutions for your unique needs</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-md hover-scale">
+                <div class="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center mb-4">
+                    <i data-feather="layers" class="text-secondary w-6 h-6"></i>
+                </div>
+                <h3 class="text-lg font-semibold text-gray-900 mb-2">Responsive Design</h3>
+                <p class="text-gray-600">Flawless on all devices</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-md hover-scale">
+                <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                    <i data-feather="bar-chart-2" class="text-primary w-6 h-6"></i>
+                </div>
+                <h3 class="text-lg font-semibold text-gray-900 mb-2">SEO Optimized</h3>
+                <p class="text-gray-600">Rank higher with our strategies</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-md hover-scale">
+                <div class="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center mb-4">
+                    <i data-feather="zap" class="text-secondary w-6 h-6"></i>
+                </div>
+                <h3 class="text-lg font-semibold text-gray-900 mb-2">Lightning Fast</h3>
+                <p class="text-gray-600">Optimized for speed and performance</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-900 px-4 sm:px-6 lg:px-8">
+<div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Our <span class="text-primary">Web Wizardry</span></h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">From concept to launch, we handle every pixel with care</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-lg hover-scale">
+                    <div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
+                        <i data-feather="globe" class="text-primary w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Website Design</h3>
+                    <p class="text-gray-600 mb-4">Beautiful, intuitive designs that reflect your brand and engage your audience.</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-secondary w-5 h-5 mr-2 mt-0.5"></i>
+                            <span class="text-gray-700">Custom UI/UX Design</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-secondary w-5 h-5 mr-2 mt-0.5"></i>
+                            <span class="text-gray-700">Responsive Layouts</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-secondary w-5 h-5 mr-2 mt-0.5"></i>
+                            <span class="text-gray-700">Brand Identity Integration</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg hover-scale">
+                    <div class="w-14 h-14 bg-secondary/10 rounded-lg flex items-center justify-center mb-6">
+                        <i data-feather="code" class="text-secondary w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Web Development</h3>
+                    <p class="text-gray-600 mb-4">Robust, scalable code that brings your digital vision to life with precision.</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-primary w-5 h-5 mr-2 mt-0.5"></i>
+                            <span class="text-gray-700">Frontend & Backend</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-primary w-5 h-5 mr-2 mt-0.5"></i>
+                            <span class="text-gray-700">CMS Integration</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-primary w-5 h-5 mr-2 mt-0.5"></i>
+                            <span class="text-gray-700">API Development</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg hover-scale">
+                    <div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
+                        <i data-feather="shopping-cart" class="text-primary w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">E-Commerce Solutions</h3>
+                    <p class="text-gray-600 mb-4">Powerful online stores designed to convert visitors into loyal customers.</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-secondary w-5 h-5 mr-2 mt-0.5"></i>
+                            <span class="text-gray-700">Shopify & WooCommerce</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-secondary w-5 h-5 mr-2 mt-0.5"></i>
+                            <span class="text-gray-700">Payment Gateway Setup</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="text-secondary w-5 h-5 mr-2 mt-0.5"></i>
+                            <span class="text-gray-700">Inventory Management</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">Our <span class="text-primary">Pixel Perfect</span> Projects</h2>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">A glimpse of our digital craftsmanship</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="group relative overflow-hidden rounded-xl shadow-lg">
+                <img src="http://static.photos/technology/640x360/1" alt="Tech Startup Website" class="w-full h-64 object-cover transition duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-6">
+                    <div>
+                        <h3 class="text-white text-xl font-bold mb-1">Tech Startup</h3>
+                        <p class="text-gray-200">Modern landing page for a SaaS company</p>
+                    </div>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-xl shadow-lg">
+                <img src="http://static.photos/food/640x360/2" alt="Restaurant Website" class="w-full h-64 object-cover transition duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-6">
+                    <div>
+                        <h3 class="text-white text-xl font-bold mb-1">Gourmet Eats</h3>
+                        <p class="text-gray-200">Online ordering system for a restaurant</p>
+                    </div>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-xl shadow-lg">
+                <img src="http://static.photos/education/640x360/3" alt="E-Learning Platform" class="w-full h-64 object-cover transition duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-6">
+                    <div>
+                        <h3 class="text-white text-xl font-bold mb-1">LearnHub</h3>
+                        <p class="text-gray-200">Interactive e-learning platform</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-12">
+            <a href="#" class="inline-flex items-center text-primary font-medium group">
+                View All Projects
+                <i data-feather="arrow-right" class="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-primary text-white px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">What Our <span class="text-secondary">Clients</span> Say</h2>
+                <p class="text-primary-200 max-w-3xl mx-auto">Don't just take our word for it - here's what our clients have to say about working with us</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white/10 backdrop-blur-sm p-8 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="flex-shrink-0">
+                            <img class="h-10 w-10 rounded-full" src="http://static.photos/people/200x200/1" alt="Sarah Johnson">
+                        </div>
+                        <div class="ml-3">
+                            <p class="text-sm font-medium">Sarah Johnson</p>
+                            <p class="text-xs text-primary-200">CEO, TechStart Inc.</p>
+                        </div>
+                    </div>
+                    <p class="text-primary-100">"PixelCraft transformed our outdated website into a modern, lead-generating machine. Our conversion rates have doubled!"</p>
+                    <div class="mt-4 flex">
+                        <i data-feather="star" class="w-4 h-4 text-yellow-300 fill-yellow-300"></i>
+                        <i data-feather="star" class="w-4 h-4 text-yellow-300 fill-yellow-300"></i>
+                        <i data-feather="star" class="w-4 h-4 text-yellow-300 fill-yellow-300"></i>
+                        <i data-feather="star" class="w-4 h-4 text-yellow-300 fill-yellow-300"></i>
+                        <i data-feather="star" class="w-4 h-4 text-yellow-300 fill-yellow-300"></i>
+                    </div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm p-8 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="flex-shrink-0">
+                            <img class="h-10 w-10 rounded-full" src="http://static.photos/people/200x200/2" alt="Michael Chen">
+                        </div>
+                        <div class="ml-3">
+                            <p class="text-sm font-medium">Michael Chen</p>
+                            <p class="text-xs text-primary-200">Founder, Gourmet Delights</p>
+                        </div>
+                    </div>
+                    <p class="text-primary-100">"The e-commerce site they built for us is not only beautiful but incredibly functional. Our online sales have increased by 150%."</p>
+                    <div class="mt-4 flex">
+                        <i data-feather="star" class="w-4 h-4 text-yellow-300 fill-yellow-300"></i>
+                        <i data-feather="star" class="w-4 h-4 text-yellow-300 fill-yellow-300"></i>
+                        <i data-feather="star" class="w-4 h-4 text-yellow-300 fill-yellow-300"></i>
+                        <i data-feather="star" class="w-4 h-4 text-yellow-300 fill-yellow-300"></i>
+                        <i data-feather="star" class="w-4 h-4 text-yellow-300 fill-yellow-300"></i>
+                    </div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm p-8 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="flex-shrink-0">
+                            <img class="h-10 w-10 rounded-full" src="http://static.photos/people/200x200/3" alt="Emma Rodriguez">
+                        </div>
+                        <div class="ml-3">
+                            <p class="text-sm font-medium">Emma Rodriguez</p>
+                            <p class="text-xs text-primary-200">Marketing Director, LearnUp</p>
+                        </div>
+                    </div>
+                    <p class="text-primary-100">"Their attention to detail and user experience design is unparalleled. We've received countless compliments on our new platform."</p>
+                    <div class="mt-4 flex">
+                        <i data-feather="star" class="w-4 h-4 text-yellow-300 fill-yellow-300"></i>
+                        <i data-feather="star" class="w-4 h-4 text-yellow-300 fill-yellow-300"></i>
+                        <i data-feather="star" class="w-4 h-4 text-yellow-300 fill-yellow-300"></i>
+                        <i data-feather="star" class="w-4 h-4 text-yellow-300 fill-yellow-300"></i>
+                        <i data-feather="star" class="w-4 h-4 text-yellow-300"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="bg-gradient-to-r from-primary to-secondary rounded-2xl p-8 md:p-12 text-white">
+            <div class="md:flex items-center justify-between">
+                <div class="mb-8 md:mb-0">
+                    <h2 class="text-2xl md:text-3xl font-bold mb-4">Ready to Transform Your Digital Presence?</h2>
+                    <p class="text-white/90 max-w-lg">Let's create something extraordinary together. Get in touch with our team today.</p>
+                </div>
+                <div>
+                    <a href="#contact" class="bg-white text-primary hover:bg-gray-100 font-medium py-3 px-8 rounded-lg transition shadow-lg inline-flex items-center">
+                        Get Started
+                        <i data-feather="arrow-right" class="ml-2 w-5 h-5"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Contact Section -->
+<section id="contact" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">Let's <span class="text-primary">Connect</span></h2>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">Have a project in mind or questions about our services? We'd love to hear from you.</p>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <div>
+                <form class="space-y-6" action="https://formspree.io/f/xbjvnvyr" method="POST">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Name</label>
+                            <input type="text" id="name" name="name" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary focus:border-primary transition">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                            <input type="email" id="email" name="email" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary focus:border-primary transition">
+                        </div>
+                    </div>
+                    <div>
+                        <label for="subject" class="block text-sm font-medium text-gray-700 mb-1">Subject</label>
+                        <input type="text" id="subject" name="subject" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary focus:border-primary transition">
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                        <textarea id="message" name="message" rows="5" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary focus:border-primary transition"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-primary hover:bg-primary/90 text-white font-medium py-3 px-6 rounded-lg transition shadow-lg">
+                        <input type="hidden" name="_replyto" value="webmaking23@gmail.com">
+Send Message
+                    </button>
+                </form>
+            </div>
+            <div>
+                <div class="bg-white p-8 rounded-xl shadow-lg h-full">
+                    <h3 class="text-xl font-bold text-gray-900 mb-6">Contact Information</h3>
+                    <div class="space-y-6">
+                    <div class="flex items-start">
+                            <div class="flex-shrink-0">
+                                <i data-feather="mail" class="text-primary w-6 h-6"></i>
+                            </div>
+                            <div class="ml-3">
+                                <p class="text-sm font-medium text-gray-500">Email</p>
+                                <p class="text-gray-900">webmaking23@gmail.com</p>
+                            </div>
+                        </div>
+<div class="flex items-start">
+                            <div class="flex-shrink-0">
+                                <i data-feather="phone" class="text-primary w-6 h-6"></i>
+                            </div>
+                            <div class="ml-3">
+                                <p class="text-sm font-medium text-gray-500">Phone</p>
+                                <p class="text-gray-900">+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0">
+                                <i data-feather="map-pin" class="text-primary w-6 h-6"></i>
+                            </div>
+                            <div class="ml-3">
+                                <p class="text-sm font-medium text-gray-500">Office</p>
+                                <p class="text-gray-900">123 Digital Lane, Suite 400<br>Techville, CA 90210</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8 pt-8 border-t border-gray-200">
+                        <h3 class="text-xl font-bold text-gray-900 mb-4">Follow Us</h3>
+                        <div class="flex space-x-4">
+                            <a href="#" class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center text-gray-700 hover:bg-primary hover:text-white transition">
+                                <i data-feather="twitter" class="w-5 h-5"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center text-gray-700 hover:bg-primary hover:text-white transition">
+                                <i data-feather="instagram" class="w-5 h-5"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center text-gray-700 hover:bg-primary hover:text-white transition">
+                                <i data-feather="linkedin" class="w-5 h-5"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center text-gray-700 hover:bg-primary hover:text-white transition">
+                                <i data-feather="facebook" class="w-5 h-5"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-12 px-4 sm:px-6 lg:px-8">
+<div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <i data-feather="box" class="text-primary h-6 w-6"></i>
+                        <span class="ml-2 text-xl font-bold">PixelCraft</span>
+                    </div>
+                    <p class="text-gray-400">We craft digital experiences that inspire and engage.</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Services</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Web Design</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Web Development</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">E-Commerce</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">SEO</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Company</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition">About Us</a></li>
+                        <li><a href="#portfolio" class="text-gray-400 hover:text-white transition">Portfolio</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Careers</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Newsletter</h3>
+                    <p class="text-gray-400 mb-4">Subscribe to our newsletter for the latest updates.</p>
+                    <form class="flex">
+                        <input type="email" placeholder="Your email" class="px-4 py-2 rounded-l-lg focus:outline-none text-gray-900 w-full">
+                        <button type="submit" class="bg-primary hover:bg-primary/90 px-4 py-2 rounded-r-lg">
+                            <i data-feather="send" class="w-5 h-5"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="mt-12 pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm">© 2023 PixelCraft. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="text-gray-400 hover:text-white transition text-sm">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition text-sm">Terms of Service</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition text-sm">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Vanta.js background
+        VANTA.NET({
+            el: "#vanta-bg",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0x6366f1,
+            backgroundColor: 0x111827,
+            points: 10.00,
+            maxDistance: 22.00,
+            spacing: 16.00
+        });
+// Initialize Feather Icons
+        feather.replace();
+    </script>
+</body>
+</html>
